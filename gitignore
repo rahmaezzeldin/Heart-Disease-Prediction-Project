@@ -1,0 +1,13 @@
+# تجاهل الملفات المؤقتة التي تنشئها بايثون
+__pycache__/
+*.py[cod]
+*$py.class
+
+# تجاهل بيئات العمل الافتراضية
+.env
+.venv
+venv/
+ENV/
+
+# تجاهل نقاط الحفظ التلقائي لـ Jupyter Notebook
+.ipynb_checkpoints
